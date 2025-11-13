@@ -1,0 +1,75 @@
+.body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px ;
+    border: 1px solid #cc8502;
+    width: 800px;
+    height: 400px;
+}
+
+.title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    background-color: #fc912d;
+    height: 10vh;
+    border-radius: 10px 10px 0px 0px;
+}
+
+.title h1 {
+    color: white;
+}
+
+.card {
+    display: flex;
+}
+
+.card h2 {
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+
+.Longitud {
+    display: flex;
+    background-color: rgb(255, 255, 255);
+    width: 400px;
+    height: 336px;
+    border-radius: 0px 0px 0px 10px;
+    flex-direction: column;
+}
+
+
+.Temperatura {
+    display: flex;
+    background-color: rgb(255, 255, 255);
+    width: 400px;
+    height: 336px;
+    border-radius: 0px 0px 10px 0px;
+    flex-direction: column;
+}
+
+.resultado{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 30vh;
+    background-color: #f3f3f3;
+}
+
+.longitudValor input{
+    width: 119px;
+}
+
+.valorTem input{
+    width: 127px;
+}

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor de unidades</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="body">
+    <script src="AppConverter.js"></script>
+    <main class="container">
+        <div class="title">
+            <h1>Calculadora</h1>
+        </div>
+        <div class="card">
+            <form class="Longitud" onsubmit=convertirLongitud(event) id="formLong">
+                <h2> Longitud</h2>
+                <div class="LongitudOpcion">
+                    <label for="tipo">Seleciona longitud</label>
+                    <select name="" id="tipo">
+                        <option value="m-->km">m-->km</option>
+                        <option value="km-->m">km-->m</option>
+                        <option value="cm-->m">cm-->m</option>
+                        <option value="m-->cm">m-->cm</option>
+                    </select>
+                </div>
+                <div class="longitudValor">
+                    <label for="valor">Digite valor</label>
+                    <input type="number" id="valor" placeholder="Digite: " value="0">
+                </div>
+                <div class="resultado">
+                    <h3>Resultado</h3>
+                    <p id="resultadoLongitud"></p>
+                </div>
+                <div class="buttons">
+                    <button type="submit">Calcular</button>
+                    <button type="button" onclick="limpiarPantallaLongitud()">limpiar</button>
+                </div>
+            </form>
+
+            <form class="Temperatura" onsubmit="convertirTemperatura(event)" id="formTemp">
+                <h2>temperatura</h2>
+                <div class="TemperaturaOpcion">
+                    <label for="temperaturaTipo">Selecione temperatura</label>
+                    <select name="" id="temperaturaTipo">
+                        <option value="c-->f">c-->f</option>
+                        <option value="f-->c">f-->c</option>
+                    </select>
+                    <div class="valorTem">
+                        <label for="valorTemperatura">Digite valor: </label>
+                        <input type="number" id="valorTemperatura" placeholder="Digite: " value="0">
+                    </div>
+                </div>
+                <div class="resultado">
+                    <h3>Resultado</h3>
+                    <p id="resultadoTemperatura"></p>
+                </div>
+                <div class="buttons">
+                    <button type="submit">Calcular</button>
+                    <button type="button" onclick="limpiarPantallaTemperatura()">limpiar</button>
+                </div>
+            </form>
+        </div>
+    </main>
+</body>
+</html>
