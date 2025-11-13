@@ -18,8 +18,8 @@ function convertirLongitud(event){
     
     if (tipo in diccionarioLongitud){
         const resultado = diccionarioLongitud[tipo](valor);
-
-        document.getElementById(`resultadoLongitud`).innerHTML = `${tipo} ==>${resultado}`;
+        const localString = resultado.toLocaleString('en');
+        document.getElementById(`resultadoLongitud`).innerHTML = `${tipo} ==>${localString}`;
     }
     else{
         document.getElementById(`resultadoLongitud`).innerHTML = "Valor no soportado...";
@@ -44,7 +44,8 @@ function convertirTemperatura(event){
     
     if (tipo in diccionarioTemperatura){
         const resultado = diccionarioTemperatura[tipo](valor);
-        document.getElementById(`resultadoTemperatura`).innerHTML = `${tipo} ==>${resultado}`;
+        const localString = resultado.toLocaleString('en');
+        document.getElementById(`resultadoTemperatura`).innerHTML = `${tipo} ==>${localString}`;
     }
     else{
         document.getElementById(`resultadoTemperatura`).innerHTML = "Valor no soportado...";
